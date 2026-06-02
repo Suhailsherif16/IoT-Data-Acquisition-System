@@ -106,6 +106,6 @@ Remote Monitoring Dashboard
 
 ## Author
 
-Pooja B.R.
+Suhail sherif
 
 Aspiring Data Analyst | Embedded Systems & IoT Enthusiast
