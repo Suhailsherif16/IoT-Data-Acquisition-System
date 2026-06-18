@@ -126,7 +126,7 @@ Data analytics and prediction
 👨‍💻 Author
 
 
-Yuvaraj K
+Suhail sherif
 
 
 
